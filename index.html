@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sawan Safai Services</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f7f5;color:#18352b}
+header{background:#075c43;color:white;padding:25px 18px;text-align:center}
+header h1{margin:5px 0;font-size:27px}
+header p{margin:8px 0}
+nav{background:#064832;padding:12px;text-align:center}
+nav a{color:white;margin:0 9px;text-decoration:none;font-size:14px}
+.hero{padding:35px 18px;text-align:center;background:#dff3e9}
+.hero h2{font-size:27px}
+.btn{display:inline-block;background:#087c51;color:white;padding:13px 20px;border:0;border-radius:7px;text-decoration:none;font-size:16px}
+section{padding:25px 18px}
+h2{text-align:center;color:#075c43}
+.services{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.service{background:white;padding:20px 10px;border-radius:10px;text-align:center;box-shadow:0 2px 8px #0001}
+.service b{display:block;margin-top:8px}
+form{background:white;padding:18px;border-radius:12px;max-width:500px;margin:auto}
+input,select,textarea{width:100%;padding:12px;margin:8px 0 15px;border:1px solid #bbb;border-radius:6px;font-size:16px}
+label{font-weight:bold}
+button{cursor:pointer}
+footer{background:#064832;color:white;text-align:center;padding:20px}
+#message{color:#087c51;text-align:center;font-weight:bold}
+</style>
+</head>
+<body>
+<header>
+<h1>SAWAN-SAFai-SERVICES</h1>
+<p>Professional Cleaning & Contract Services</p>
+<p>सफाई का भरोसा, सेवा बेहतरीन</p>
+</header>
+<nav>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#booking">Contact</a>
+</nav>
+<div class="hero">
+<h2>सफाई के ठेके के लिए संपर्क करें</h2>
+<p>ऑफिस, बिल्डिंग, स्कूल और फैक्ट्री की प्रोफेशनल सफाई।</p>
+<a class="btn" href="#booking">ठेके के लिए पूछताछ करें</a>
+</div>
+<section id="services">
+<h2>हमारी सेवाएँ</h2>
+<div class="services">
+<div class="service">🏢<b>ऑफिस और कंपनी</b></div>
+<div class="service">🏬<b>बिल्डिंग और सोसायटी</b></div>
+<div class="service">🏫<b>स्कूल और कॉलेज</b></div>
+<div class="service">🏭<b>फैक्ट्री सफाई</b></div>
+</div>
+</section>
+<section id="about">
+<h2>हमारे बारे में</h2>
+<p style="text-align:center">Sawan Safai Services में हम संस्थानों और व्यावसायिक परिसरों के लिए सफाई के काम के ठेके और नियमित सफाई सेवाएँ उपलब्ध कराने का लक्ष्य रखते हैं।</p>
+</section>
+<section id="booking">
+<h2>सफाई के ठेके के लिए पूछताछ</h2>
+<form id="bookingForm">
+<label>आपका नाम</label>
+<input name="name" required placeholder="अपना नाम लिखें">
+<label>मोबाइल नंबर</label>
+<input name="phone" type="tel" required pattern="[0-9]{10}" placeholder="10 अंकों का मोबाइल नंबर">
+<label>संस्थान का नाम</label>
+<input name="company" placeholder="कंपनी / स्कूल / बिल्डिंग का नाम">
+<label>किस काम का ठेका चाहिए?</label>
+<select name="service" required>
+<option value="">सेवा चुनें</option>
+<option>ऑफिस और कंपनी</option>
+<option>बिल्डिंग और सोसायटी</option>
+<option>स्कूल और कॉलेज</option>
+<option>फैक्ट्री</option>
+</select>
+<label>पता और काम की जानकारी</label>
+<textarea name="details" rows="4" placeholder="जगह और काम की जानकारी लिखें"></textarea>
+<button class="btn" type="submit">पूछताछ जमा करें</button>
+<p id="message"></p>
+</form>
+</section>
+<footer>
+<p>SAWAN-SAFai-SERVICES</p>
+<p>Cleaning Contract & Services</p>
+</footer>
+<script>
+document.getElementById("bookingForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("message").textContent="धन्यवाद! आपका फॉर्म इस डेमो में भर गया है। अभी जानकारी सर्वर पर नहीं भेजी गई है।";
+this.reset();
+});
+</script>
+</body>
+</html>
