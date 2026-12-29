@@ -85,10 +85,23 @@ footer{background:#064832;color:white;text-align:center;padding:20px}
 <p>Cleaning Contract & Services</p>
 </footer>
 <script>
-document.getElementById("bookingForm").addEventListener("submit",function(e){
-e.preventDefault();
-document.getElementById("message").textContent="धन्यवाद! आपका फॉर्म इस डेमो में भर गया है। अभी जानकारी सर्वर पर नहीं भेजी गई है।";
-this.reset();
+const whatsappNumber = "919399253944";
+
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const data = new FormData(this);
+
+  const message =
+    "Sawan Safai Services - New Enquiry\n" +
+    "नाम: " + data.get("name") + "\n" +
+    "मोबाइल: " + data.get("phone") + "\n" +
+    "संस्थान: " + data.get("company") + "\n" +
+    "सेवा: " + data.get("service") + "\n" +
+    "पता: " + data.get("details");
+
+  window.location.href =
+    "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(message);
 });
 </script>
 </body>
